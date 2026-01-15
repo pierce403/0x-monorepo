@@ -64,7 +64,7 @@
         "@0x/ts-doc-gen": "^0.0.17",
         "@0x/tslint-config": "^3.0.1",
         "@types/fetch-mock": "^6.0.3",
-        "@types/lodash": "4.14.104",
+        "@types/lodash": "4.17.20",
         "@types/mocha": "^5.2.7",
         "@types/query-string": "^5.1.0",
         "@types/sinon": "^2.2.2",

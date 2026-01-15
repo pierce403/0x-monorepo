@@ -81,7 +81,7 @@
         "redux-devtools-extension": "^2.13.2",
         "rollbar": "^2.4.7",
         "sass-loader": "^7.1.0",
-        "semver": "5.5.0",
+        "semver": "5.7.2",
         "semver-sort": "0.0.4",
         "styled-components": "^4.1.1",
         "thenby": "^1.2.3",
@@ -98,7 +98,7 @@
         "@types/find-versions": "^2.0.0",
         "@types/is-mobile": "0.3.0",
         "@types/jsonschema": "^1.1.1",
-        "@types/lodash": "4.14.104",
+        "@types/lodash": "4.17.20",
         "@types/material-ui": "^0.20.0",
         "@types/node": "*",
         "@types/numeral": "^0.0.26",
@@ -134,6 +134,6 @@
         "webpack": "^4.20.2",
         "webpack-bundle-analyzer": "^3.0.3",
         "webpack-cli": "3.1.2",
-        "webpack-dev-server": "^3.1.9"
+        "webpack-dev-server": "^5.2.1"
     }
 }

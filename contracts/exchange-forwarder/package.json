@@ -52,7 +52,7 @@
         "@0x/dev-utils": "^2.3.1",
         "@0x/sol-compiler": "^3.1.13",
         "@0x/tslint-config": "^3.0.1",
-        "@types/lodash": "4.14.104",
+        "@types/lodash": "4.17.20",
         "@types/mocha": "^5.2.7",
         "@types/node": "*",
         "chai": "^4.0.1",
